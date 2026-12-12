@@ -1,0 +1,843 @@
+{
+ "schema": 1,
+ "source": "luraph152antitamper.lua.txt",
+ "profiles": {
+  "1": {
+   "sample": 1,
+   "position": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "size": [
+    0,
+    123,
+    0,
+    102
+   ],
+   "controlPoints": [
+    [
+     [
+      0.125,
+      -6,
+      0,
+      6
+     ],
+     [
+      0,
+      -5,
+      0,
+      -8
+     ],
+     [
+      0,
+      2,
+      -0.0625,
+      4
+     ]
+    ],
+    [
+     [
+      0.5,
+      -1,
+      0.5,
+      -7
+     ],
+     [
+      0,
+      3,
+      0,
+      -8
+     ],
+     [
+      -0.125,
+      2,
+      0,
+      4
+     ]
+    ],
+    [
+     [
+      0,
+      1,
+      0.0625,
+      -1
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      -2,
+      0.125,
+      0
+     ]
+    ],
+    [
+     [
+      0.25,
+      -8,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0.0625,
+      -3,
+      0.125,
+      2
+     ]
+    ],
+    [
+     [
+      0.5,
+      2,
+      0.5,
+      7
+     ],
+     [
+      0,
+      5,
+      0.125,
+      3
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "queries": [
+    {
+     "method": "GetLength"
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.6666666865348816
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.5
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.7142857313156128
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.1666666716337204
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.5714285969734192
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.3571428656578064
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.0714285746216774
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.800000011920929
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.1818181872367859
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.4000000059604645
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.4444444477558136
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.2142857164144516
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.6875
+    }
+   ],
+   "taskDelay": 146,
+   "folderName": "479488",
+   "digest": "c2b8652db2606bac8158f1031360616fa65118c4ff5ecac128f248862881671a"
+  },
+  "2": {
+   "sample": 2,
+   "position": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "size": [
+    0,
+    114,
+    0,
+    193
+   ],
+   "controlPoints": [
+    [
+     [
+      0,
+      9,
+      0,
+      -6
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      -7
+     ]
+    ],
+    [
+     [
+      0,
+      -4,
+      0,
+      -8
+     ],
+     [
+      0.125,
+      -2,
+      0.125,
+      5
+     ],
+     [
+      0,
+      -6,
+      0,
+      4
+     ]
+    ],
+    [
+     [
+      0.5,
+      -9,
+      0.0625,
+      -10
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      -7,
+      0,
+      -3
+     ]
+    ],
+    [
+     [
+      0,
+      -1,
+      0.5,
+      3
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      -5,
+      0,
+      3
+     ]
+    ],
+    [
+     [
+      0.375,
+      -6,
+      0.375,
+      3
+     ],
+     [
+      0.125,
+      -6,
+      0.125,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0.25,
+      8,
+      0.5,
+      5
+     ],
+     [
+      0,
+      4,
+      0,
+      -6
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   ],
+   "queries": [
+    {
+     "method": "GetLength"
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.6000000238418579
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.125
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.1428571492433548
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.5333333611488342
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.75
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.4285714328289032
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.8999999761581421
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.6000000238418579
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.5
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.1538461595773697
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.8333333134651184
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.8125
+    }
+   ],
+   "taskDelay": 502,
+   "folderName": "1962067461",
+   "digest": "5ae69ab0c9216b0490f7c7901bd1fe6ced1a3f9689503e15da947f8efb79c28b"
+  },
+  "3": {
+   "sample": 3,
+   "position": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "size": [
+    0,
+    158,
+    0,
+    153
+   ],
+   "controlPoints": [
+    [
+     [
+      0.25,
+      9,
+      0.25,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      6,
+      0,
+      4
+     ],
+     [
+      0,
+      -2,
+      0,
+      -4
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0.5,
+      -4,
+      0.25,
+      -3
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      -0.0625,
+      0,
+      0.125,
+      3
+     ]
+    ],
+    [
+     [
+      0,
+      -2,
+      0.5,
+      -7
+     ],
+     [
+      0.125,
+      -1,
+      0,
+      6
+     ],
+     [
+      0,
+      1,
+      0,
+      5
+     ]
+    ],
+    [
+     [
+      0.1875,
+      -2,
+      0,
+      -2
+     ],
+     [
+      0,
+      6,
+      0,
+      -5
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0.375,
+      8,
+      0.1875,
+      -9
+     ],
+     [
+      0,
+      -3,
+      -0.125,
+      3
+     ],
+     [
+      0.125,
+      7,
+      0.125,
+      -1
+     ]
+    ]
+   ],
+   "queries": [
+    {
+     "method": "GetLength"
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.0714285746216774
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.699999988079071
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.4545454680919647
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.4000000059604645
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.0714285746216774
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.20000000298023224
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.20000000298023224
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.4375
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.6875
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.75
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.06666667014360428
+    }
+   ],
+   "taskDelay": 844,
+   "folderName": "1942460327",
+   "digest": "608fd9c4f38d2b3121cc54bd080647be6288582180d1ee003f44edf92d40ccb6"
+  },
+  "5": {
+   "sample": 5,
+   "position": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "size": [
+    0,
+    162,
+    0,
+    188
+   ],
+   "controlPoints": [
+    [
+     [
+      0.0625,
+      9,
+      0.125,
+      1
+     ],
+     [
+      0,
+      4,
+      0,
+      5
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0.5,
+      -6,
+      0,
+      -10
+     ],
+     [
+      0,
+      -5,
+      0,
+      -3
+     ],
+     [
+      0,
+      -3,
+      0,
+      -5
+     ]
+    ],
+    [
+     [
+      0,
+      4,
+      0.25,
+      7
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      -0.125,
+      4,
+      0,
+      -5
+     ]
+    ]
+   ],
+   "queries": [
+    {
+     "method": "GetLength"
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.2857142984867096
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.46666666865348816
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.75
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.1818181872367859
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.4000000059604645
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.2666666805744171
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.27272728085517883
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.0714285746216774
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.6000000238418579
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.2857142984867096
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.1666666716337204
+    }
+   ],
+   "taskDelay": 225,
+   "folderName": "1484690079",
+   "digest": "b47f302e537a1e3c648025f54bd34d099846c881efba7e48253172d688b462f2"
+  },
+  "6": {
+   "sample": 6,
+   "position": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "size": [
+    0,
+    211,
+    0,
+    132
+   ],
+   "controlPoints": [
+    [
+     [
+      0,
+      6,
+      0.0625,
+      3
+     ],
+     [
+      0,
+      -3,
+      0,
+      7
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -3,
+      0,
+      -5
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      -0.125,
+      2,
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -7,
+      0.5,
+      7
+     ],
+     [
+      0,
+      5,
+      0,
+      -5
+     ],
+     [
+      0,
+      0,
+      0,
+      -2
+     ]
+    ],
+    [
+     [
+      0,
+      4,
+      0.5,
+      -1
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      2
+     ]
+    ]
+   ],
+   "queries": [
+    {
+     "method": "GetLength"
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.875
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.23076923191547394
+    },
+    {
+     "method": "GetPositionOnCurve",
+     "t": 0.25
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.20000000298023224
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.6000000238418579
+    },
+    {
+     "method": "GetTangentOnCurve",
+     "t": 0.875
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.2222222238779068
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.8999999761581421
+    },
+    {
+     "method": "GetPositionOnCurveArcLength",
+     "t": 0.6666666865348816
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.800000011920929
+    },
+    {
+     "method": "GetTangentOnCurveArcLength",
+     "t": 0.625
+    }
+   ],
+   "taskDelay": 510,
+   "folderName": "1106469638",
+   "digest": "d13bc4f87bf52005956238d641df5c178f01e45f27c52172d80749f1c447ada9"
+  }
+ }
+}

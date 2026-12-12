@@ -1,0 +1,1220 @@
+f.F = function(o, z, F, d)
+    local i, Z, R, M, C, J, X, U = D[26], D[64], D[22], D[45], D[90], D[130], D[107], D[117]
+    local y, T, H, g, u, p, P = D[66], D[74], D[12], D[108], D[38], D[32], D[86]
+    local Y, e, w, K, l = D[105], D[69], D[76], D[97], D[139]
+    local m = i(B[41], B[24], B[19]// B[41])
+    local G, W, t = i(z, m), i(F, m % B[41]), i(d, m)
+    local E = C(81)
+    local N, Q = i(1004151, 1032663), 26
+    local A, S, j, v, V, x, b, c, L, q, I, k, r
+    for y = 0, 80 do
+        local A, h = T(o, N, N + 1) N += 2
+        local I
+        if A < 59 then
+            I = A - 35
+        elseif A < 91 then
+            I = A - 36
+        else
+            I = A - 39
+        end
+        local R
+        if h < 59 then
+            R = h - 35
+        elseif h < 91 then
+            R = h - 36
+        else
+            R = h - 39
+        end
+        M(E, y, i(I * 87 + R, Q % 256)) Q =(Q * 15 + 44)% 251
+    end
+    A, S, j = {}, 0, 1
+    for i = 0, 80 do
+        if R(E, i)== 124 then
+            A[j] = X(E, S, i - S) j += 1 S = i + 1
+        end
+    end
+    A[j] = X(E, S, 81 - S) U(E, 0, 0, 81) v = 48 V, x, b, c, L = y(v), y(v), y(v), y(v), y(v) q, I = i(991468, 1045511), 25996 k = function(i)
+        r = 0
+        for _ = 1, i do
+            local C = T(o, q) q += 1
+            local t
+            if C < 59 then
+                t = C - 35
+            elseif C < 91 then
+                t = C - 36
+            else
+                t = C - 39
+            end
+            r = r * 87 + t
+        end
+        return r
+    end
+    for A = 1, v do
+        local R = I I =(I * 747 + 38348)% B[41]
+        local h = I I =(I * 747 + 38348)% B[41]
+        local y = I I =(I * 747 + 38348)% B[41]
+        local M =(R * B[41]+ h)% B[19]
+        local l =(h * B[41]+ y)% B[19] V[A] = i(k(2), R % 4096) x[A] = i(k(2), h % 64) b[A] = i(k(1), y % 64) c[A] = i(k(5), M) L[A] = i(k(5), l)
+    end
+    local h, a, f = y(8), "", 0
+    for E = 1, v do
+        local k, I, S, D, r = V[E], x[E], b[E], c[E], L[E]
+        if k <= 89 then
+            if k <= 60 then
+                if k <= 36 then
+                    h[I] = i(Z(h[I], D), h[S])
+                else
+                    local t = l[A[9]]
+                    local M = t and t[A[3]]
+                    local v = l[A[7]]
+                    local y, U, o, E, W = 0, 0, 0, 0, 0
+                    local r, j = 0, 0
+                    if M and Y(M)== A[5] then
+                        local i, h = e(M, A[2])
+                        if i == A[1] and h ==- 1 then
+                            r = 1
+                        end
+                    end
+                    if v and Y(v)== A[5] then
+                        local i, h = e(v, A[2])
+                        if i == A[1] and h ==- 1 then
+                            j = 1
+                        end
+                    end
+                    if M then
+                        local i i = function(Q)
+                            y = Q
+                            return M(i)(Q + 1)
+                        end
+                        local R, h = g(i, 1)
+                        if not R and h ~= nil then
+                            local I = w(h)
+                            local A = H(I, - 16)
+                            local i = 18582599
+                            for h = 1, #A do
+                                i =(i * 2277 + T(A, h))% B[19]
+                            end
+                            o = i
+                        end
+                        local I = {} I[A[6]] = function(w, X)
+                            U += 1
+                            return w[X]
+                        end
+                        local l = u({}, I) g(function()
+                            return l[B[41]]
+                        end)
+                        if y >= 160 and y <= 117 + 83 and v then
+                            local b b = function(i)
+                                if i <= 0 then
+                                    return v(621657)
+                                end
+                                return M(b)(i - 1)
+                            end
+                            local h, i = g(b, y - 1)
+                            if h and Y(i)== A[12] then
+                                for A = 1, #i do
+                                    E += T(i, A)
+                                end
+                            end
+                            local I = g(b, y)
+                            if not I then
+                                W = 1
+                            end
+                        end
+                    end
+                    local C =(y >= 160 and y <= 117 + 83) and 1 or 0
+                    local R = 52224351
+                    local x, k = 95983, 130826 R =(R * x + k +(y - U)* 7617)% B[19] R =(R * x + k + C * 53535 + r * 27781 + j * 24627)% B[19] R =(R * x + k +(o % B[41]))% B[19] R =(R * x + k + E * 13897)% B[19] R =(R * x + k + W * 18247)% B[19]
+                    local X = i(R, 255600059)% B[19] h[I] = i(h[I], X) h[S] = i(h[S], Z(X, D))
+                end
+            elseif k <= 73 then
+                local v = y(32)
+                local c = 10247321
+                local j = c
+                for I = 1, 8 do
+                    local i = h[(j % 8)+ 1] j = j // 8
+                    local A =(I - 1)* 4 v[A + 1] = i % 256 i = i // 256 v[A + 2] = i % 256 i = i // 256 v[A + 3] = i % 256 v[A + 4] =(i // 256)% 256
+                end
+                local A = C(256)
+                for i = 0, 255 do
+                    M(A, i, i)
+                end
+                local Y = 0
+                for i = 0, 255 do
+                    local h = R(A, i) Y =(Y + h + v[(i % 32)+ 1])% 256
+                    local I = R(A, Y) M(A, i, I) M(A, Y, h)
+                end
+                local g, E = 0, 0
+                local function l()
+                local w, x g =(g + 1)% 256 w = R(A, g) E =(E + w)% 256 x = R(A, E) M(A, g, x) M(A, E, w)
+                return R(A,(w + x)% 256)
+            end
+            for _ = 1, I do
+                l()
+            end
+            local D = J(o)
+            local r = #o
+            local T = C(t)
+            local Z, V = y(W), y(W)
+            local S = G
+            for A = 1, W do
+                local h, I = 0, 0
+                if S + 7 < r then
+                    for I = 0, 3 do
+                        local i = R(D, S + I)
+                        local A
+                        if i < 59 then
+                            A = i - 35
+                        elseif i < 91 then
+                            A = i - 36
+                        else
+                            A = i - 39
+                        end
+                        h = h * 87 + A
+                    end
+                    for h = 4, 7 do
+                        local i = R(D, S + h)
+                        local A
+                        if i < 59 then
+                            A = i - 35
+                        elseif i < 91 then
+                            A = i - 36
+                        else
+                            A = i - 39
+                        end
+                        I = I * 87 + A
+                    end
+                end
+                S += 8
+                local y = l()+ l()* 256
+                local M = l()+ l()* 256 Z[A] = i(h, y) V[A] = i(I, M)
+            end
+            local b = 0
+            for i = 1, W do
+                local h, A = Z[i], V[i]
+                if h >= 0 and A >= 0 and h + A <= r and b + A <= t then
+                    for y = 0, A - 1 do
+                        local i = R(D, h + y)
+                        local I = l()
+                        if i >= 35 and i <= 126 and i ~= 59 and i ~= 92 then
+                            local A, h
+                            if i < 59 then
+                                A = i - 35
+                            elseif i < 92 then
+                                A = i - 36
+                            else
+                                A = i - 37
+                            end
+                            A =(A - I)% 90
+                            if A < 24 then
+                                h = A + 35
+                            elseif A < 56 then
+                                h = A + 36
+                            else
+                                h = A + 37
+                            end
+                            M(T, b, h)
+                        else
+                            M(T, b, i)
+                        end
+                        b += 1
+                    end
+                end
+            end
+            a = X(T, 0, b) U(A, 0, 0, 256) U(D, 0, 0, r) U(T, 0, 0, t)
+            local x = 110547063
+            local L, N = 74143, 115063
+            local e = c
+            for A = 1, 8 do
+                x =(i(x, h[(e % 8)+ 1]% B[19])* L + N)% B[19] e = e // 8
+            end
+            f = x
+        else
+            local A = i(h[I], h[S])
+            local R = A % B[41]
+            local y =(A - R)/ B[41] h[I] =(R * D +((y * D)% B[41])* B[41])% B[18]
+        end
+    elseif k <= 120 then
+        if k <= 100 then
+            break
+        else
+            h[I] = D
+        end
+    elseif k <= 145 then
+        h[I] =((h[I]% B[19])* D + r)% B[19]
+    else
+        local b = B[19]// 4
+        local W, E, o = 7493778, 1931, 1024
+        local R, M, v = 99930913, 118481, 183729
+        local U, r, j = 22135, 903, 19099
+        local function y(t, F, N, I)
+        local H =(t and P(t)) and U or 0
+        local Q =(t and p(t)== nil) and r or 0
+        local S, u, X = 0, 0, 0
+        local d
+        if t then
+            local M, v = K(t)
+            for r = 1, 96 do
+                if not M then
+                    break
+                end
+                if Y(v)== A[5] then
+                    local t, d = e(v, A[2])
+                    if t ~= A[1] or d ~=- 1 then
+                        S += 1
+                    end
+                end
+                local d = W
+                for t = 1, #M do
+                    d =(i(d, T(M, t))* E + o)% b
+                end
+                if d == F or d == N or d == I then
+                    u = i(u, d) X =(X + d)% b
+                end
+                M, v = K(t, M)
+            end
+        end
+        d =(t and S == 0) and j or 0 R =(R * M + v +(i(u, X)% B[41])+ H + Q + d)% B[19]
+    end
+    y(l[A[12]], 16829783, 23661625, 2134248) y(l[A[8]], 43564270, 25660985, 28463437) y(l[A[11]], 11185456, 20565965, 63042015) y(l[A[4]], 21902369, 2558401, 25304717) y(l[A[13]], 35978548, 51939592, 23179398)
+    local t, x = g(l[A[7]])
+    local X =(not t and Y(x)== A[12]) and #x or 0 R =(R * M + v + X * 3871)% B[19]
+    local k = i(R, 37627649)% B[19] h[I] = i(h[I], k) h[S] = i(h[S], Z(k, D))
+end
+end
+return a, f
+end
+
+f.q = function(a, k, e)
+    if e < B[39]- 265 then
+        if e <= B[23]- 379 then
+            if e < B[23]- 398 then
+                k[19], k[17], k[2], k[15] = 457664165, 98898156, 2026090768, 3537336928
+                local p, z, d, g, I = D[139], a[11], D[64], a[19], D[105]
+                local x, y = D[108], D[74]
+                local E, m, N, Q, o, S, L, j, T, C, H, c, F, M, w, R, O, h, q, A, t, b, v
+                local G = 214
+                local s = 78 + G
+                while s ~= 101 + G do
+                    if s <= 2 + G then
+                        if s <= G - 32 then
+                            if s <= G - 56 then
+                                k[2] = z(k[2]+ E, d(k[17], 16)) k[15] = d(z(k[15], k[17])+ k[2], 1) s = 101 + G
+                            elseif s < G - 50 then
+                                c, F, M = p[q[2]], 0, 0 w, R = c[q[9]], c[q[4]] O, h = p[q[5]], A[q[6]] s = 44 + G
+                            else
+                                if L and j ~= nil then
+                                    s = G - 23
+                                else
+                                    s = G - 4
+                                end
+                            end
+                        elseif s <= G - 23 then
+                            x(R, j) s = G - 4
+                        elseif s < G - 3 then
+                            S = function(M, e, h, i, A)
+                                local o, O, X, B, d, G, g, t, J, l
+                                local m = 145
+                                local a = m - 15
+                                while a ~= m - 47 do
+                                    if a <= m - 2 then
+                                        if a < m - 14 then
+                                            if a < m - 28 then
+                                                if a < m - 38 then
+                                                    if not (d and G and g == 1 and l ~= nil) then
+                                                        a = m - 6
+                                                    else
+                                                        a = m + 57
+                                                    end
+                                                else
+                                                    B = 0 a = m - 4
+                                                end
+                                            elseif a <= m - 19 then
+                                                O = O + 1 a = m + 19
+                                            else
+                                                t, J = x(w, function()
+                                                    local w, A, E w = function(u)
+                                                        if u == M then if i ~= nil then l = e(h, i) else l = e(h)
+                                                    end
+                                                    return 1
+                                                end
+                                                return w(u + 1)+ 0
+                                            end
+                                            A, E = x(w, 1) if not A then
+                                            return nil
+                                        end
+                                        return E
+                                    end) a = m - 2
+                                end
+                            elseif a <= m - 6 then
+                            if a <= m - 13 then
+                                a =(I(l)== I(0)) and (m + 52) or (m + 39)
+                            else
+                                return 0
+                            end
+                        elseif a < m - 3 then a =(I(l)== I(v)) and (m + 9) or (m + 61) else
+                        if not t or J == nil then
+                            a = m + 7
+                        else
+                            a = m + 29
+                        end
+                    end
+                elseif a < m + 30 then
+                if a < m + 10 then
+                    if a <= m + 7 then
+                        return 0
+                    else
+                        O, X = 1,(#l) a = m + 19
+                    end
+                elseif a < m + 20 then
+                    a =(O <= X) and (m + 43) or (m + 61)
+                else
+                    d, G, g = x(R, J) a = m - 39
+                end
+            elseif a < m + 44 then
+            if a <= m + 39 then
+                return I(l)== I(v) and #l or 0
+            else
+                o = O B = B + y(l, o) a = m - 19
+            end
+        elseif a < m + 53 then
+        return l
+    elseif a < m + 58 then a =(A == 2) and (m - 13) or (m - 29) else
+    return B
+end
+end
+end
+s = 72 + G
+else
+    local k =(I(T)== t and C ~= nil) and S(F - 1, T, C, nil, 3) or 0 o = o + k * 997 M =(o + S(F, O, Q, nil, 1)* 5523)* N s = 27 + G
+end
+elseif s < 45 + G then
+    if s < 12 + G then
+        L, j = x(w, function()
+            x(H, 1)
+        end) s = G - 32
+    elseif s <= 27 + G then
+        m = z(z(M, 2978809597)* 109035, 4059886468) k[19] = d(z(k[19], m), 27) k[17] = z(k[17], d(k[19]+ k[2], 20)) s = 83 + G
+    else
+        T, C = p[q[3]], p[q[1]] H = function(O)
+            F = O
+            return H(O + 1)+ 0
+        end
+        s = 11 + G
+    end
+elseif s < 73 + G then
+    if s < 65 + G then
+        E = z(z(788446, 2897949577)* 534171 +(k[22] or 0), 1384176149) k[19] = d(z(k[19], E), 27) k[17] = z(k[17], d(k[19]+ k[2], 20)) s = G - 56
+    else
+        N =(F >= 19896 and F <= 20007) and 1 or 0 Q = 28951 o = S(F - 1, O, Q, nil, 1)* 6591 + S(F - 1, h, {v}, nil, 2)* 4433 s = 2 + G
+    end
+elseif s < 79 + G then
+    q = f.u(a[12](f.r, 53747, 53808), 862136739) A = p[q[7]] t, b, v = I(I), I(q), q[8] s = G - 51
+else
+    k[2] = z(k[2]+ m, d(k[17], 16)) k[15] = d(z(k[15], k[17])+ k[2], 1) D[78](q) s = 64 + G
+end
+end
+return a[14](k[19],(83250078 * 37 - 12), - 2642155)
+elseif e <= B[23]- 394 then
+    local G, s = a[11], D[64]
+    local z = G(G(101272, 1197363000)* 440855 +(G(k[18] or 0, k[19])), 1755276674) k[19] = s(G(k[19], z), 27) k[17] = G(k[17], s(k[19]+ k[2], 20)) k[2] = G(k[2]+ z, s(k[17], 16)) k[15] = s(G(k[15], k[17])+ k[2], 1)
+    return a[14](k[17],(3543616613 + 94), - 2838649)
+else
+    local s = k[9][7]
+    local q = k[9][63]
+    if k[9][72]> 0 and s <= q or not (k[9][72]> 0) and s >= q then
+        local G, D = a[2], a[16]
+        local I = 87 * 87
+        local F = I * 87
+        local z = s - 32
+        if z < q then
+            z = q
+        end
+        for e = s, z, - 1 do
+            local a = e * 5
+            local q =(k[13][G(k[29], a + 2)]* 87 + k[13][G(k[29], a + 3)])* F +(k[13][G(k[29], a)]* I + k[13][G(k[29], a + 1)]* 87 + k[13][G(k[29], a + 4)]) D(k[21], e * 4, q)
+        end
+        k[9][7] = z - 1
+        return a[3](e, 161, 7)
+    else
+        k[9] = k[9][20]
+        return a[3](e, 147, 67)
+    end
+end
+
+f.j = function(G, u, Z)
+    if Z <= B[13]+ 15 then
+        if Z < B[23]- 231 then
+            if Z <= B[23]- 259 then
+                u[28][42] =(582475 * u[28][42]+ 141599273)% B[19] u[28][42] =(1139631 * u[28][42]+ 146557309)% B[19]
+                return G[3](Z, 153, - 550)
+            elseif Z < B[39]- 148 then
+                local g = f.M
+                local y = {} y[64], y[42], y[69], y[40], y[19] = 0, 0, g, 0, f.Y u[28] = y
+                return G[3](Z, 188, - 582)
+            else
+                local J, Z, M, g = D[139], G[11], D[64], D[105]
+                local l, H, Y = D[94], D[32], D[108]
+                local y = f.u(G[12](f.r, 51190, 51297), 1403638095)
+                local B, K, X, n, R, T = J[y[10]], J[y[9]], J[y[7]], y[3], J[y[8]], y[11]
+                local N, t = Y(function()
+                    local j, t = R[y[6]], y[1]
+                    local q = g(B)== T and X ~= nil and X(B)== y[5] and H(B)== n and H(K)== n
+                    local C = q and l(B[t](B, y[12]), K) and g(R)== g({}) and g(j)== y[4] and not Y(B[t], B) and not Y(K[y[2]], K)
+                    return C
+                end) D[78](y)
+                local x = 0 x +=
+                if g(B)== T and H(B)== n then
+                    866754
+                else
+                    875314 x +=
+                    if not (N and t == true) then
+                        142686
+                    else
+                        1012906
+                        local b = Z(Z(x, 644512106)* 301333 +(Z(u[18] or 0, u[2])), 1967680701) u[19] = M(Z(u[19], b), 27) u[17] = Z(u[17], M(u[19]+ u[2], 20)) u[2] = Z(u[2]+ b, M(u[17], 16)) u[15] = M(Z(u[15], u[17])+ u[2], 1)
+                        return G[14](u[15],(27150540 * 83 + 3), - 3141980)
+                    end
+                elseif Z < B[39]- 100 then
+                    if Z < B[23]- 219 then
+                        if not u[1] then
+                            u[11], u[4], u[6], u[24] = 0, 0, {}, false
+                            return G[3](Z, 221, - 307)
+                        end
+                        u[11], u[4] = f.o(u[1], 4)
+                        return G[24](B[13], 206, - 691)
+                    else
+                        local y = G[26](40) y[1], y[2], y[3], y[4], y[5], y[6] = 22228, 22616, 19452, 19840, 20843, 21231 y[7], y[8], y[9], y[10], y[11], y[12] = 50605, 50993, 53355, 53743, 49775, 50163 y[13], y[14], y[15], y[16], y[17], y[18] = 52957, 53345, 17247, 17635, 49368, 49756 y[19], y[20], y[21], y[22], y[23], y[24] = 52565, 52953, 19017, 19405, 22647, 23035 y[25], y[26], y[27], y[28], y[29], y[30] = 21243, 21631, 16850, 17238, 50214, 50601 y[31], y[32], y[33], y[34], y[35], y[36] = 18620, 19007, 17838, 18225, 19866, 20253 y[37], y[38], y[39], y[40] = 21784, 22171, 18229, 18616 u[25] = y u[16] = G[26](20)
+                        local B = {} B[7], B[63], B[72], B[20], B[44] = 1, 20, 1, u[9], 0 u[9] = B
+                        return G[3](Z, 150, - 752)
+                    end
+                elseif Z < B[23]- 180 then
+                    D[108](function()
+                        local _ u[28][64] = true _ = u[28][42][nil] u[28][69](nil, 242496741, 1, 4) u[28][40] = 501024000 u[28][19]()
+                    end)
+                    return G[3](Z, 182, - 314)
+                else
+                    u[28][64] = u[28][64]- u[28][64]% 2 + 1 u[28][42] =(967047 * u[28][42]+ 19021173)% B[19]
+                    return G[3](Z, 106, - 753)
+                end
+            elseif Z <= B[23]- 140 then
+                if Z < B[39]- 69 then
+                    u[1] = f.f(u[3], u[7])(u[21], u[27])
+                    if not u[1] then
+                        u[27], u[21] = nil, nil u[24] = false
+                        return G[3](Z, 180, - 393)
+                    end
+                    u[27], u[21] = nil, nil do
+                        local Z = G[11]
+                        local g = f.X(G[12](f.r, Z(2981436650, 2981451579), Z(1897210667, 1897228499)), 1298300598, 1257)
+                        local y = {} y[1], y[2], y[3], y[4], y[5] = 3689699329, 1100317590, g, 682351031, 466814855 y[6], y[7], y[8], y[9] = 1727597340, 0, 1471636867, 32
+                        local B = g and f.f(u[3], u[7])(g, y) or nil
+                        local K = B and G[21](B, 0) or 0
+                        if B then
+                            D[117](B, 0, 0, 32)
+                        end
+                        u[7] = Z(u[7], K, 3683714359)
+                    end
+                    return Z - 64
+                elseif Z <= B[13]+ 31 then
+                    local K = f.M
+                    local g = G[26](4) g[1], g[2], g[3], g[4] = 4294949198, 4294949838, 4294948192, 4294948161
+                    for u = 1, 4 do
+                        local y = G[11](g[u], 18082 +(u - 1)* 179) K(y, 1, y)
+                    end
+                    u[7] = K(u[3], 1, f.e(f.k(u[21]), u[14]))
+                    local y = {} y[62], y[35], y[71], y[74], y[47] = 1, #u[14], 1, u[9], 0 u[9] = y
+                    return G[3](Z, 153, - 683)
+                else
+                    local M, H, Y, n = G[11], G[30], G[22], G[19]
+                    local R, T, b, l = f[18](f.V, f.V(G[12](f.r, 22203, 22205), 392290))
+                    local X = 60074173
+                    if l ~= B[42] or not D[94](R, B[7]) or b ~= false or T ~= 2 then
+                        X = M(X, 41072249)
+                    end
+                    local g = G[26](8) g[1], g[2], g[3], g[4], g[5], g[6], g[7], g[8] = 551862851, 550652090, 897973957, 856536916, 794513559, 545483518, 750545977, 549551672
+                    local x = 0
+                    for u = 1, #g do
+                        x =(x * 51 + g[u])% B[18]
+                    end
+                    local K, y, J, Z = 2014738733, 787732102, 1491156461, 1519853662 K =(K + y)% B[18] Z = M(Z, K) Z = H(Y(Z, 16), n(Z, 16)) J =(J + Z)% B[18] y = M(y, J) y = H(Y(y, 12), n(y, 20)) K =(K + y)% B[18] Z = M(Z, K) Z = H(Y(Z, 8), n(Z, 24)) J =(J + Z)% B[18] y = M(y, J) y = H(Y(y, 7), n(y, 25)) u[22] = M(K, y, J, Z, x, X)
+                    return G[14](u[22],(3433504890 + 44), - 2322526)
+                end
+            elseif Z <= B[39]- 25 then
+                if Z < B[13]+ 57 then
+                    local g = f.M g(0, 0, 0)
+                    local y = G[26](20) y[1], y[2], y[3], y[4], y[5], y[6] = 16703, 16539, 16391, 16483, 17359, 17195 y[7], y[8], y[9], y[10], y[11], y[12] = 17047, 17139, 16991, 17851, 17703, 17539 y[13], y[14], y[15], y[16], y[17], y[18] = 17647, 17483, 18359, 18196, 18296, 18140 y[19], y[20] = 17984, 18852
+                    for u = 1, #y do
+                        local B = G[11](y[u], 16569 +(u - 1)* 100) g(B, 1, B)
+                    end
+                    g(u[3], 1,(u[28][64]== true) and (u[28][40]% B[41]) or 330660664) g(u[22], 1, u[22]) g(u[10], 1, u[3]) g(u[18], 1, u[18])
+                    return G[3](Z, 224, - 1162)
+                else
+                    u[6] = G[26](u[11])
+                    local g, K, J, M = D[69](f.H, f.V(G[12](f.r, 22197, 22199), 109866))
+                    local y = 91191799
+                    if g ~= B[42] or not M or not f[6](K, B[7]) or J ~= 0 then
+                        y = G[11](y, 171942921)
+                    end
+                    u[7] = G[11](u[7], u[23] or 0, y)
+                    if u[4]> 0 then
+                        D[117](u[1], 0, 0, u[4])
+                    end
+                    u[24] = true
+                    return G[9](Z, 138, 26)
+                end
+            elseif Z < B[23]- 98 then
+                if u[8] and u[8]> 0 then
+                    D[117](u[29], 0, 0, u[8])
+                end
+                u[29], u[13], u[12] = nil, nil, nil u[3] = 6219
+                local g, K, J, M = f[23](f.X, f.V(G[12](f.r, 19011, 19013), 319168))
+                local y = 28037881
+                if J ~= B[42] or not f[32](M, B[7]) or K ~= false or g ~= 3 then
+                    y = G[11](y, 110859401)
+                end
+                u[22] = G[11](u[22], G[11](y, 37714500))
+                return G[14](u[22],(3476261011 + 58), - 3019151)
+            else
+                local y = D[90](24) u[5] = D[132]((G[11](587928521, D[108](G[2], y, 29) and 37207 or 22228)* 33293 + 18513)% B[18], 19) D[117](y, 0, 0, 24)
+                return G[3](Z, 18, - 605)
+            end
+        end
+    else
+        h = 748
+        local g, i, L, C, W, d, N f.S = function(I, b, J, Z, v, Q, m, z)
+            if not g then
+                L, C, W, d, N, g = D[26], D[134], D[12], D[94], f[18], true i = f.V(D[12](f.r, 19844, 19862), 218057)
+            end
+            local y = 118
+            local U, A, j, h, H, G = y + 38, 0, 0, 1, nil, 27198555
+            while U ~= y - 93 do
+                if U <= y + 4 then
+                    if U <= y - 57 then
+                        local j, h, H, b, v = N(3, W(i, 12, 15))
+                        if d(H, J[Z]) and b == 2 and v == false and j == I[7] and d(h, I[6]) then
+                            G =(G * 100033 + 252823 + 14342)% B[19] U = y - 26
+                        else
+                            A = C(A, 104350747) G =(G * 100033 + 252823 + 57337)% B[19] U = y - 26
+                        end
+                    elseif U <= y - 26 then
+                        local j, h, H, b, Z = N(1, W(i, 5, 8))
+                        if b == false and h == I[7] and d(j, f.S) and H == 8 and d(Z, I[6]) then
+                            G =(G * 78587 + 223567 + 50270)% B[19] U = y + 4
+                        else
+                            A = C(A, 107068025) G =(G * 78587 + 223567 + 59001)% B[19] U = y + 4
+                        end
+                    else
+                        local h, A, H, Z, v = N(4, W(i, 1, 4))
+                        if d(h, I[6]) and d(H, b[45]) and Z == 0 and A == I[7] and v then
+                            G =(G * 98699 + 194379 + 47362)% B[19] U = y - 93
+                        else
+                            j = C(j, 116835505) G =(G * 98699 + 194379 + 49733)% B[19] U = y - 93
+                        end
+                    end
+                elseif U < y + 39 then
+                    local j, h, H, b, Z = N(2, W(i, 16, 19))
+                    if j == z and H == I[7] and h == false and d(Z, m) and d(b, I[6]) then
+                        G =(G * 85357 + 83683 + 58858)% B[19] U = y + 62
+                    else
+                        A = C(A, 155936743) G =(G * 85357 + 83683 + 18917)% B[19] U = y + 62
+                    end
+                elseif U <= y + 62 then
+                    local A =(Q - 1)// 4
+                    if A == 0 then
+                        h = 1
+                    elseif A == 1 and v > 0 then
+                        h =((v - 1)// 16)+ 1
+                    else
+                        h =((A - 2 + Z * 7)%#I[9])+ 1
+                    end
+                    H = I[9]
+                    if H and #H > 0 then
+                        U = y + 96
+                    else
+                        j = C(j, 122384849) G =(G * 69669 + 252543 + 4617)% B[19] U = y - 57
+                    end
+                else
+                    local A, Z, v, J = N(f.Q, W(i, 9, 11))
+                    if A ~= I[7] or v ~= 3 or J ~= false or not d(Z, I[6]) then
+                        j = C(j, 134611197)
+                    end
+                    if h < 1 or h >#H then
+                        h = 1
+                    end
+                    local m = f.Q(h, I, b)
+                    local z = L(H[h],(I[29]* 1951 + h * 61061)% B[18])
+                    if m == z and j == 0 then
+                        G =(G * 69669 + 252543 + 40326)% B[19] U = y - 57
+                    else
+                        j = C(j, 115637691) G =(G * 69669 + 252543 + 4617)% B[19] U = y - 57
+                    end
+                end
+            end
+            return A, j, G
+        end
+    end
+end
+
+f.A = function(aa, og, hB)
+    local n, i, K, Q, H, Y = D[26], D[66], D[44], D[12], D[86], D[134]
+    local g, m, c, M, T, b, X, y, U, V, u, p, z, N, j, A, o, O, k, S, P, l, W, h, R, F, q, v, C, d, I, G, t, r, Z, s, e, L, w, x, E
+    local a =(B[41]-(65394 - 15))
+    local J = 41 + a
+    while J ~= a - 41 do
+        if J <= a - 11 then
+            if J < a - 30 then
+                if J <= a - 39 then
+                    B[9] = {l, w, x, h} Z(B[9])
+                    if not s(L(B[9]), nil) or not r(B[9]) then
+                        B[33] += y
+                    end
+                    J = a - 11
+                elseif J < a - 36 then
+                    for O = 1, #k do
+                        local D =(j[E(k, O, O)]- O * 26 - 28)% N A[O] = E(S, D + 1, D + 1)
+                    end
+                    local O = D[142](A) S, k, j, A = nil, nil, nil, nil T, b, X, y = E(O, #O, #O), 1, 1, 512 W = {}
+                    for D = 1, #O do
+                        if E(O, D, D)== T then
+                            W[#W + 1] = E(O, b, D - 1) b = D + 1
+                        end
+                    end
+                    O, T, b = nil, nil, nil U = B[37]+ B[37] h = {}
+                    for O = 1, U do
+                        h[O] = W[O]
+                    end
+                    Z(h) V, u = W[U + 1], W[U + 2] F, q, v = W[U + 5], W[U + 6], W[U + 7]
+                    local Q = w[W[U + 3]] R =(Q and t(Q)== u) and e(Q, W[U + 4]) or nil
+                    if not R or t(R)~= v then
+                        B[21] += X
+                    end
+                    p = W[U + 8] z = s(x, p) J = a - 6
+                else
+                    f.P = f.P(B[20][7], D[106], D[14], K, D[39], f.V(Q(f.r, 52526, 52528), 229009), D[139], D[138], B[5], D[18], D[102], f.V(Q(f.r, 17639, 17639), 783024), D[20], B[20][3], D[90], B[20][2], D[36], B[20][20], D[25], D[40], false, {}, D[21], f[32], D[22])(f.J, i, B[19], D[132], B[41], 198, 44, D[114], B[18], f.c, B[20][5], D[69], D[64], f[10], Y, D[123], f.g, f.V(Q(f.r, 22627, 22632), 293246), D[88], D[76], D[105], D[74], D[52], D[117], n) J = 22 + a
+                end
+            elseif J <= a - 22 then
+                local m = Q(f.r, 66425, 66426)..Q(f.r, 30931, 30945)..Q(f.r, 52532, 52537)
+                local o = Q(f.r, 52314, 52516)..Q(f.r, 21721, 21768)..Q(f.r, 49334, 49358)
+                local s = 23
+                local D = i(s)
+                for O = 1, #m do
+                    D[Q(m, O, O)] = O - 1
+                end
+                local w = 2684733942
+                for O = 1, #o, 12 do
+                    w =(w *(694 * 37 - 31)+ 5146673)% B[18]
+                    local J = D[Q(o, O, O)]* s + D[Q(o, O + 1, O + 1)]
+                    local m = n(D[Q(o, O + 10, O + 10)]* s + D[Q(o, O + 11, O + 11)], w % 52)
+                    local a = 0
+                    for J = 9, 2, - 1 do
+                        a = a * s + D[Q(o, O + J, O + J)]
+                    end
+                    B[20][n(J, w % 43)] = n(a, w, g[(m % 3)+ 1])
+                end
+                J = a - 17
+            elseif J < a - 16 then
+                f.z = f.z(nil, nil, D[139], K, B[20][3], D[52], f.V(Q(f.r, 22627, 22632), 293246), Y, D[64], B[19], B[18], D[105], D[20], f[6], D[36], H, f.J, f.g)(B[41], B[20][20], n, D[117], false, nil, D[39], B[20][7], f.p, D[16], D[25], D[102], B[20][5], B[20][2], D[123], D[22], D[132], B[5]) J = a - 31
+            else
+                B[12] = function(N, X, P, S)
+                    local _, p = M(N)
+                    local Z = 162
+                    local h = Z - 61
+                    while h ~= Z - 48 do
+                        if h < Z - 7 then
+                            if h <= Z - 61 then
+                                if s(p, l[N]) and (not S or r(S)) then
+                                    h = Z + 6
+                                else
+                                    return false
+                                end
+                            else
+                                if h <= Z - 30 then
+                                    local I = true
+                                    if R and O[N] then
+                                        if p ~= nil and t(p)== v then
+                                            I = s(R(p, F), q)
+                                        elseif O[N]~= 2 then
+                                            I = false
+                                        end
+                                    end
+                                    if I then
+                                        h = Z + 18
+                                    else
+                                        return false
+                                    end
+                                else
+                                    if r(B[9]) then
+                                        h = Z - 30
+                                    else
+                                        return false
+                                    end
+                                end
+                            end
+                        else
+                            if h <= Z + 6 then
+                                if (B[21]+ B[33])== 266930581 and s(X, P) then
+                                    h = Z + 32
+                                else
+                                    return false
+                                end
+                            else
+                                if h <= Z + 18 then
+                                    if s(L(B[9]), nil) then
+                                        h = Z - 48
+                                    else
+                                        return false
+                                    end
+                                else
+                                    if s(L(w), x) and (I == nil or (s(w[C], I) and s(w[d], G))) then
+                                        h = Z - 8
+                                    else
+                                        return false
+                                    end
+                                end
+                            end
+                        end
+                    end
+                    return true
+                end
+                J = 16 + a
+            end
+        elseif J <= 6 + a then
+            if J < a - 5 then
+                C, d = W[U + 9], W[U + 10] I, G = w[C], w[d] W = nil m, c = w, nil
+                if x ~= nil and not z then
+                    local D = x
+                    for a = 1, 2 do
+                        if t(D)~= u then
+                            break
+                        end
+                        local O = e(D, V)
+                        if O == nil or t(O)~= u then
+                            m = nil
+                            break
+                        end
+                        if a == 1 then
+                            c = O
+                        end
+                        m = O D = L(m)
+                    end
+                    if m == nil or t(m)~= u then
+                        B[33] += y
+                    end
+                end
+                if not z and (m == nil or (not s(L(m), nil) and not s(L(m), p))) then
+                    B[21] += X
+                end
+                M = function(P)
+                    local I = P + P
+                    local C, l = h[I - 1], h[I]
+                    local N
+                    if #C == 0 then
+                        return w, x == nil and e(w, l) or w[l], C, l
+                    end
+                    N = w[C]
+                    if N ~= nil and t(N)== u then
+                        return N, e(N, l), C, l
+                    end
+                    return N, nil, C, l
+                end
+                J = a - 4
+            elseif J <= a - 4 then
+                for E = 1, B[37] do
+                    local W, n, D, Q, k, U
+                    local a = 126
+                    local J = a - 7
+                    while J ~= a - 46 do
+                        if J <= a - 25 then
+                            if J < a - 39 then
+                                B[21] += X J = a - 25
+                            else
+                                if x ~= nil and (c or m)~= nil and t(c or m)== u then
+                                    local O, D =(#Q == 0) and k or Q, c or m
+                                    local a = e(w, O)
+                                    if a ~= nil and D[O]~= nil and not s(a, D[O]) then
+                                        B[33] += y
+                                    end
+                                end
+                                if z and O[E] then
+                                    local D =(#Q == 0) and k or Q
+                                    if e(w, D)~= nil then
+                                        B[21] += X
+                                    end
+                                end
+                                if O[E] and #Q > 0 and n ~= nil and L(n)~= nil then
+                                    B[33] += y
+                                end
+                                W = O[E] J = 16 + a
+                            end
+                        elseif J < a - 6 then
+                            n, D, Q, k = M(E) l[E] = D U = o[E] J = 11 + a
+                        elseif J < 12 + a then
+                            if U ~= nil and not s(D, U) then
+                                J = a - 40
+                            else
+                                J = a - 25
+                            end
+                        else
+                            if W == 1 then
+                                if D == nil or t(D)~= v or not R or not s(R(D, F), q) then
+                                    B[21] += X
+                                end
+                            elseif W == 2 then
+                                if n == nil or not r(n) then
+                                    B[33] += y
+                                elseif D ~= nil and t(D)== v then
+                                    if not R or not s(R(D, F), q) then
+                                        B[33] += y
+                                    end
+                                end
+                            elseif D ~= nil and t(D)== v and R then
+                                local O = false
+                                if #Q > 0 then
+                                    O = n ~= nil and r(n)
+                                elseif m ~= nil and t(m)== u then
+                                    O = r(m) and m[k]~= nil
+                                end
+                                if not O and z and #Q == 0 then
+                                    O = e(w, k)== nil
+                                end
+                                if O and not s(R(D, F), q) then
+                                    B[21] += X
+                                end
+                            end
+                            J = a - 46
+                        end
+                    end
+                end
+                J = a - 39
+            else
+                f[29], f[20], f[27], f.t, f[6], f[26] = D[69], H, D[25], D[43], D[94], i k = k ..E(f.r, 50997, 51170) O[2], O[32], O[4], O[16], O[13], O[30] = 2, 1, 1, 1, 1, 1 k = k ..E(f.r, 51301, 51307) O[9], O[14], O[5], O[21], O[22], O[8] = 1, 1, 1, 1, 1, 1 k = k ..E(f.r, 17643, 17834) O[26], O[3], O[10], O[28], O[29], O[1] = 1, 1, 1, 1, 2, 2 k = k ..E(f.r, 52234, 52304) O[11], O[18], O[27], O[15], O[7] = 1, 2, 1, 1, 1 k = k ..E(f.r, 52541, 52561) f[23], f[4], f[19] = D[69], D[45], D[102] N, j, A = #S, {}, {}
+                for O = N, 1, - 1 do
+                    j[E(S, O, O)] = O - 1
+                end
+                J = a - 37
+            end
+        elseif J < 23 + a then
+            if J < 17 + a then
+                local o = f.V(Q(f.r, 21772, 21774), 323767)
+                local function O(c, w, l, y, C, S)
+                local T, m, J, M = f[29](c, o)
+                local H = 0
+                if m ~= w then
+                    H = Y(H, l)
+                end
+                if J ~= false then
+                    H = Y(H, y)
+                end
+                if not D[94](M, B[7]) then
+                    H = Y(H, C)
+                end
+                if T ~= B[42] then
+                    H = Y(H, S)
+                end
+                return H
+            end
+            local w = Y(O(B[35], 0, 27062139, 186024097, 126656909, 265625247), O(f.V, 2, 222752871, 186089901, 120616745, 165753499), O(f.v, 5, 91070355, 190867193, 128738309, 166698967)) B[3] = n(129138765, n(B[22], 27165725)) B[34] = n(186852681, n(B[22], 27165725)) B[30] = n(85624839, B[3])
+            if w ~= 0 then
+                B[21] += 1
+            end
+            B[23], B[13], B[39] = n(129139152, B[3]), n(186852773, B[34]), n(44566797, B[30]) B[20] = i(23) g = {B[34], B[30], B[3]} J = a - 22
+        else
+            f.E = f.E(f.V(Q(f.r, 22627, 22632), 293246), D[106], K, B[5], f.J, f.g, {}, {}, D[117], B[41], D[123], i, B[20][5], B[18], Y, f[20], f[15], D[114], D[20])(B[19], D[22], D[39], B[20][2], B[20][3], D[132], B[20][20], D[64], D[25], f.y, false, 136, D[36], D[102], B[20][7], n, D[52], D[21]) f.K = f.K(Y, D[71], n, H, D[48], i, D[64], B[19], D[139], D[42], D[69], f[32], nil, 219, D[22], D[88], D[90], f.V(Q(f.r, 22627, 22632), 293246))(D[52], D[20], D[78], D[25], D[63], K, D[123], true, nil, f.V(Q(f.r, 22209, 22209), 681799), D[102], B[5], D[117], B[18], B[41], D[36], D[132], D[39])
+            if not B[11](f) then
+                B[28](f)
+            end
+            return 40387
+        end
+    elseif J <= 29 + a then
+        f[16], f[12], f.m, f[10], f[22], f[18] = K, Q, D[7], H, D[36], D[69] o, O = {}, {} k = E(f.r, 49290, 49330) o[26], o[7], o[9], o[30], o[10], o[16] = i, D[150], n, D[130], D[74], D[55] S = E(f.r, 49265, 49286) o[15], o[3], o[11], o[22], o[14], o[8] = D[142], D[89], H, D[138], K, D[151] k = k ..E(f.r, 22181, 22193) o[32], o[21], o[4], o[13], o[27], o[28] = D[3], D[64], D[15], D[121], D[106], D[159] S = S ..E(f.r, 30892, 30918) o[5] = D[65] J = 6 + a
+    else
+        B[28], B[11] = D[77], H P = D[32] B[46] = i(B[24])
+        local O, o, m = D[90](1), D[45], D[107]
+        for D = B[24]- 1, 0, - 1 do
+            o(O, 0, D) B[46][n(D * 239 + 183, 196)% 256 + 1] = m(O, 0, 1)
+        end
+        B[47] = nil B[42], B[7] = D[69](B[35], f.V(Q(f.r, 17242, 17243), 605241))
+        if not B[11](D) then
+            B[28](D)
+        end
+        f[15], f[21], f[11], f[32], f[30], f[2] = D[94], D[123], n, D[94], Y, D[22]
+        if not B[11](D) or P(D)~= nil then
+            return false
+        end
+        B[37] = 32 l = {} B[9], B[21], B[33] = nil, 149424384, 117506197 t, r, Z, s, e = D[105], H, D[77], D[94], D[101] L, w = D[32], D[139] x = L(w) E = Q J = 29 + a
+    end
+end
+end
+
+f.S = function(I, b, J, Z, v, Q, m, z)
+    if not g then
+        L, C, W, d, N, g = D[26], D[134], D[12], D[94], f[18], true i = f.V(D[12](f.r, 19844, 19862), 218057)
+    end
+    local y = 118
+    local U, A, j, h, H, G = y + 38, 0, 0, 1, nil, 27198555
+    while U ~= y - 93 do
+        if U <= y + 4 then
+            if U <= y - 57 then
+                local j, h, H, b, v = N(3, W(i, 12, 15))
+                if d(H, J[Z]) and b == 2 and v == false and j == I[7] and d(h, I[6]) then
+                    G =(G * 100033 + 252823 + 14342)% B[19] U = y - 26
+                else
+                    A = C(A, 104350747) G =(G * 100033 + 252823 + 57337)% B[19] U = y - 26
+                end
+            elseif U <= y - 26 then
+                local j, h, H, b, Z = N(1, W(i, 5, 8))
+                if b == false and h == I[7] and d(j, f.S) and H == 8 and d(Z, I[6]) then
+                    G =(G * 78587 + 223567 + 50270)% B[19] U = y + 4
+                else
+                    A = C(A, 107068025) G =(G * 78587 + 223567 + 59001)% B[19] U = y + 4
+                end
+            else
+                local h, A, H, Z, v = N(4, W(i, 1, 4))
+                if d(h, I[6]) and d(H, b[45]) and Z == 0 and A == I[7] and v then
+                    G =(G * 98699 + 194379 + 47362)% B[19] U = y - 93
+                else
+                    j = C(j, 116835505) G =(G * 98699 + 194379 + 49733)% B[19] U = y - 93
+                end
+            end
+        elseif U < y + 39 then
+            local j, h, H, b, Z = N(2, W(i, 16, 19))
+            if j == z and H == I[7] and h == false and d(Z, m) and d(b, I[6]) then
+                G =(G * 85357 + 83683 + 58858)% B[19] U = y + 62
+            else
+                A = C(A, 155936743) G =(G * 85357 + 83683 + 18917)% B[19] U = y + 62
+            end
+        elseif U <= y + 62 then
+            local A =(Q - 1)// 4
+            if A == 0 then
+                h = 1
+            elseif A == 1 and v > 0 then
+                h =((v - 1)// 16)+ 1
+            else
+                h =((A - 2 + Z * 7)%#I[9])+ 1
+            end
+            H = I[9]
+            if H and #H > 0 then
+                U = y + 96
+            else
+                j = C(j, 122384849) G =(G * 69669 + 252543 + 4617)% B[19] U = y - 57
+            end
+        else
+            local A, Z, v, J = N(f.Q, W(i, 9, 11))
+            if A ~= I[7] or v ~= 3 or J ~= false or not d(Z, I[6]) then
+                j = C(j, 134611197)
+            end
+            if h < 1 or h >#H then
+                h = 1
+            end
+            local m = f.Q(h, I, b)
+            local z = L(H[h],(I[29]* 1951 + h * 61061)% B[18])
+            if m == z and j == 0 then
+                G =(G * 69669 + 252543 + 40326)% B[19] U = y - 57
+            else
+                j = C(j, 115637691) G =(G * 69669 + 252543 + 4617)% B[19] U = y - 57
+            end
+        end
+    end
+    return A, j, G
+end
+
+f.Q = function(M, r, Y)
+    local a, O, E, t, i, U, o, Q
+    local g = 180
+    local m = g - 22
+    while m ~= g - 67 do
+        if m <= g - 22 then
+            if m < g - 45 then
+                if m < g - 53 then
+                    Vd, T, em, rF, kO = D[150], f[20], f.V(D[12](f.r, 50183, 50185), 344152), f.V(D[12](f.r, 50174, 50179), 719545), f.V(D[12](f.r, 22213, 22218), 763248) YK, N, c, C, sU = f.V(D[12](f.r, 30868, 30870), 464846), f[29], D[132], D[134], f.V(D[12](f.r, 31012, 31016), 247219) j, J, Dx = D[32], D[105], true m = g + 3
+                else
+                    if a and a >= 1 then
+                        local z =((G(r[3])// 16)- 1)
+                        local N =(a - 1)* 16 + 1
+                        local j = a * 16
+                        if j > z then
+                            j = z
+                        end
+                        local g, m, T, t, I, i = r[4], r[32], r[16], r[17], r[26], r[13]
+                        if (B[38] and r[3]~= B[15]) then
+                            T, t = L(T, B[45]), L(t, B[43])
+                        end
+                        local U, o, Q, M = g and g[1], g and g[2], g and g[3], g and g[4]
+                        local function Y(w, h, z, X, M)
+                        local y, f, U, r
+                        local K = 177
+                        local d = K - 19
+                        while d ~= K - 31 do
+                            if d <= K - 16 then
+                                if d < K - 18 then
+                                    if h and m then
+                                        d = K + 11
+                                    else
+                                        d = K - 16
+                                    end
+                                else
+                                    if z == true then
+                                        w = L(w, l(87756985, X))
+                                    elseif z == false then
+                                        w = L(w, l(185605303, X))
+                                    elseif J(z)== kO then
+                                        if z == z and z >=-(B[19]- 1) and z <=(B[19]- 1) and (z % 1)== 0 then
+                                            w = L(w, l(z < 0 and (z + B[18]) or z, X), 93344427)
+                                        else
+                                            E = C(E, 180186479)
+                                        end
+                                    elseif z ~= nil and J(z)~= sU then
+                                        E = C(E, 157636085)
+                                    end
+                                    d = K + 28
+                                end
+                            elseif d < K - 8 then
+                                if r ~= nil then
+                                    local z, H = L(U, I), 0
+                                    if z ~= 0 then
+                                        local K = i and s(i, z)
+                                        if not K then
+                                            E = C(E, 84634589) r = nil
+                                        else
+                                            H = L(K, 1335079139)
+                                        end
+                                    end
+                                    if r ~= nil then
+                                        local d
+                                        local J = 1136740825
+                                        local z = L(T,(h * 16303)% B[18], H, 3452711687)
+                                        local K = L(l(L(t, H), 11)+ J, 0) z = L(c(z, 8)+ K, J) K = L(l(K, 3), z) z = L(c(z, 8)+ K, 590526139) K = L(l(K, 3), z)
+                                        local D = L(z + K, c(z, 13)) z = L(c(z, 8)+ K, J) K = L(l(K, 3), z)
+                                        local G = L(z + K, c(K, 13))
+                                        local i, U = L(y, D), L(f, G)
+                                        local w, M, X = U >= 2 ^ 31 and - 1 or 1,(U // 2 ^ 20)% 2048,(U % 2 ^ 20)* 2 ^ 32 + i
+                                        if M == 0 then
+                                            d = X == 0 and (w * 0) or (w *(X * 2 ^- 52)* 2 ^- 1022)
+                                        elseif M == 2047 then
+                                            d = X == 0 and (w / 0) or (0 / 0)
+                                        else
+                                            d = w *(1 + X * 2 ^- 52)* 2 ^(M - 1023)
+                                        end
+                                        if (r ~= d and not (r ~= r and d ~= d)) or (r == 0 and d == 0 and (1 / r)~=(1 / d)) then
+                                            E = C(E, 192484747)
+                                        end
+                                    end
+                                end
+                                d = K + 28
+                            elseif d < K + 12 then
+                                local T =(h - 1)* 12 y, f, U = H(m, T + 8), H(m, T), H(m, T + 4) w = L(w, l(y, X), l(f, M), l(U, 8),(h * 54803)% B[18]) r = z d = K - 9
+                            else
+                                return w
+                            end
+                        end
+                    end
+                    O = 453974841
+                    for E = N, j do
+                        local c = L((E * 40609)% B[18], l(H(r[3], E * 16 + 8), 15), l(H(r[3], E * 16 + 4), 29), l(H(r[3], E * 16), 11), l(H(r[3], E * 16 + 12), 16))
+                        if r[8] then
+                            c = L(c, l(r[8][E], 13))
+                        end
+                        local g, m = U and s(U, E), s(r[20], E)
+                        if g or m ~= nil then
+                            c = Y(c, g, m, 21, 19)
+                        end
+                        g, m = o and s(o, E), s(r[18], E)
+                        if g or m ~= nil then
+                            c = Y(c, g, m, 23, 20)
+                        end
+                        g, m = Q and s(Q, E), s(r[11], E)
+                        if g or m ~= nil then
+                            c = Y(c, g, m, 1, 25)
+                        end
+                        g, m = M and s(M, E), s(r[23], E)
+                        if g or m ~= nil then
+                            c = Y(c, g, m, 10, 26)
+                        end
+                        O = L(l(O, 12), c)
+                    end
+                end
+                m = g + 18
+            end
+        elseif m < g - 33 then
+            a = M O = 0 m = g - 46
+        else
+            m = not Dx and (g + 28) or (g + 3)
+        end
+    elseif m < g + 4 then
+        if m <= g - 6 then
+            if U ~= false or not d(o, B[7]) or i ~= 3 or Q ~= B[42] or not d(t, f.Q) then
+                m = g + 46
+            else
+                m = g - 34
+            end
+        else
+            E = 0 t, i, U, o, Q = N(1, f.V(D[12](f.r, 51174, 51177), 538400)) m = g - 6
+        end
+    elseif m < g + 19 then
+        if Y then
+            local G, a, t, i = N(r[31], kg)
+            if not t or G ~= B[42] or not d(i, B[7]) or a ~= 3 then
+                E = C(E, 129858149)
+            end
+            local O = r[2]
+            local c = j(O)
+            local m = c and s(c, rF)
+            if not c or not T(O) or not T(c) or J(m)~= lr then
+                E = C(E, 137157085)
+            else
+                local c, H, r, g = N(m, em)
+                if r ~= 2 or not d(c, B[7]) or g ~= false or H ~= B[42] then
+                    E = C(E, 137157085)
+                end
+            end
+            local g = r[14]
+            if not g or not T(g) then
+                E = C(E, 84556699)
+            else
+                for r = 1, 5 do
+                    local H, c
+                    if r == 1 then
+                        H, c = 34366, - 3
+                    elseif r == 2 then
+                        H, c = 28767, 6
+                    elseif r == 3 then
+                        H, c = 22956, 5
+                    elseif r == 4 then
+                        H, c = 49573, 4
+                    else
+                        H, c = 21738, 3
+                    end
+                    local m, Y, O, G = N(s(g, H), YK)
+                    if Y ~=(c < 0 and - c or c) or m ~= B[42] or not d(G, B[7]) or O ~=(c < 0) then
+                        E = C(E, 196957745)
+                        break
+                    end
+                end
+            end
+            if Y[48] and Y[44] and Y[42] then
+                if Y[48]> 0 and Y[44]> 0 and Y[42]>= Y[44] then
+                    local r = Y[47] and Y[47][Y[48]]
+                    if r and r[5]~= nil then
+                        local c = 0
+                        for r = Y[44], Y[42] do
+                            local E = r * 16 c = L(c,(r * 18377 + 175429423)% B[18], l(H(Y[54], E + 12), 31), l(H(Y[54], E), 7), l(H(Y[54], E + 8), 17), l(H(Y[54], E + 4), 5))
+                        end
+                        if c ~= r[5] then
+                            E = C(E, 112392023)
+                        end
+                    else
+                        E = C(E, 160509131)
+                    end
+                end
+            end
+        end
+        m = g - 67
+    elseif m <= g + 28 then
+        kg, G, l, H, s = f.V(D[12](f.r, 52520, 52522), 30726), D[39], D[64], D[123], D[101] d, L, lr, Z, cf = f[15], D[26], f.V(D[12](f.r, 20310, 20317), 691705), D[44], D[90](8) m = g - 54
+    else
+        E = C(E, 177005417) m = g - 34
+    end
+end
+return L(O, E)
+end
